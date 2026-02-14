@@ -1,0 +1,95 @@
+/* ===========================
+   Corgi Aesthetic PS4 Skin 🐶
+   Soft pastel peach theme
+   =========================== */
+
+body {
+    background: transparent !important;
+}
+
+/* Controller glow - warm corgi peach */
+.controller {
+    filter: drop-shadow(0 0 30px rgba(255, 170, 120, 0.6));
+}
+
+/* Default button */
+.button {
+    transition: all 0.1s ease-in-out;
+    opacity: 0.9;
+    border-radius: 50%;
+}
+
+/* Press animation */
+.button.pressed {
+    transform: scale(0.88);
+    filter: brightness(1.4);
+}
+
+/* 🎮 Face Buttons (soft pastel theme) */
+
+.button.cross {
+    background: #89CFF0 !important; /* soft blue */
+    box-shadow: 0 0 15px #89CFF0;
+}
+
+.button.circle {
+    background: #FF6F61 !important; /* coral */
+    box-shadow: 0 0 15px #FF6F61;
+}
+
+.button.square {
+    background: #F8C8DC !important; /* pastel pink */
+    box-shadow: 0 0 15px #F8C8DC;
+}
+
+.button.triangle {
+    background: #77DD77 !important; /* pastel green */
+    box-shadow: 0 0 15px #77DD77;
+}
+
+/* D-Pad */
+.dpad .button {
+    background: #f4a460;
+}
+
+.dpad .button.pressed {
+    background: #fff;
+}
+
+/* Triggers + bumpers */
+.trigger,
+.bumper {
+    background: #d2691e;
+}
+
+.trigger.pressed,
+.bumper.pressed {
+    background: #ffb347 !important;
+    box-shadow: 0 0 20px #ffb347;
+}
+
+/* Thumbsticks */
+.stick {
+    background: #fffaf0;
+    border: 2px solid #ffb347;
+}
+
+.stick.pressed {
+    box-shadow: 0 0 20px #ffb347;
+}
+
+/* Optional: Add floating corgi watermark */
+.controller::after {
+    content: "";
+    position: absolute;
+    bottom: -40px;
+    right: -40px;
+    width: 120px;
+    height: 120px;
+    background: url("https://upload.wikimedia.org/wikipedia/commons/6/6e/Welsh_Corgi_Pembroke_600.jpg");
+    background-size: cover;
+    opacity: 0.25;
+    border-radius: 20px;
+    pointer-events: none;
+}
+
